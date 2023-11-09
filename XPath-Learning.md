@@ -189,19 +189,23 @@ eg: //label[text()='Password']/preceding::input[1] -- will retrieve preceding no
 
 # Shortcuts used in XPath: 
 
-### Text() ==> we can use Dot(.) as shortcut to text() function 
+### Text()
+we can use Dot(.) as shortcut to text() function 
 
 eg: //*[text()=’shortcut’] ----> can be write as ----> //*[.=’shortcut’] 
 
-### Child ==> we can identify child nodes without using child key by simply writing node 
+### Child
+we can identify child nodes without using child key by simply writing node 
 
 eg: //*[text()=’shortcut’]/Child::a ---> can be write as ----> //*[text()=’shortcut’]/a 
 
-### Parent ==> we can identify parent nodes without using parent key(using 2 Dots(..)) 
+### Parent
+we can identify parent nodes without using parent key(using 2 Dots(..)) 
 
 		eg: //*[text()=’shortcut’]/parent::div ---> can be write as ---> //*[text()=’shortcut’]/.. 
 
-### Descendant ==> We can use double forward slash(//) instead of descendant key 
+### Descendant 
+We can use double forward slash(//) instead of descendant key 
 
 eg: //*[text()=’shortcut’]/descendant::div ---> cab be write as ---> //*[text()=’shortcut’]//div 
 
