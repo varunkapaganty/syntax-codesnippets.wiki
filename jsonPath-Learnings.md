@@ -38,8 +38,6 @@
 }
 
 ## Examples
-
-
 $..author                                  All authors
 $.store.book[0].author                     first author
 $.store.book[*].author                     All authors
