@@ -1,3 +1,4 @@
+# Sample JSON
 {
     "store": {
         "book": [
@@ -36,7 +37,7 @@
     "expensive": 10
 }
 
-
+## Examples
 
 
 $..author                                  All authors
