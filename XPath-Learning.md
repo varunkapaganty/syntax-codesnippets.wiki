@@ -209,6 +209,30 @@ We can use double forward slash(//) instead of descendant key
 
 eg: //*[text()=’shortcut’]/descendant::div ---> cab be write as ---> //*[text()=’shortcut’]//div 
 
+To use below above() locator import below package
+import static org.openqa.selenium.support.locators.Relativelocator.*
+### above() relative locator
+we can find the above of the current webelement
+
+Syn: //withTagname(label).above(nameEditBox)
+
+### below() relative locator
+we can find the belowof the current webelement
+
+Syn: //withTagname(label).below(DateofBirth)
+
+### ToLeftOf() relative locator
+we can find the webelement which is left of the current webelement
+
+Syn: //withTagname(label).toleftOf(nameEditBox)
+
+### TorightOf() relative locator
+we can find the webelement which is right of the current webelement
+
+Syn: //withTagname(label).torightOf(nameEditBox)
+
+
+
  
 
  
